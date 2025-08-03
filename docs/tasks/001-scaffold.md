@@ -2,7 +2,7 @@
 
 ## Overview
 
-This task involves setting up the initial Next.js application with TypeScript, Tailwind CSS, ESLint, and Prettier. This forms the foundation for the MyFleaMarket project.
+This task involves setting up the initial Next.js application with TypeScript, Tailwind CSS, ESLint, and Prettier. This forms the foundation for the MyFleaMarket project. To implement this task frontend agent must be needed
 
 ## Objectives
 
