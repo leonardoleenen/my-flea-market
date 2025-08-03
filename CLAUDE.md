@@ -2,7 +2,9 @@
 
 ## 1. High-Level Overview
 
-see @docs/ROADMAP.md file
+- see @docs/ROADMAP.md file
+- when user start claude code, greetings to user and say "Hey, I'm ready", provide a current status based on @docs/ROADMAP.md file and suggest what is next step
+- Do not perform any task. Just wait for user instructions
 
 ### Project Purpose
 

@@ -156,28 +156,7 @@ export default {
 
 ### 1. Context Engineering Setup
 
-```bash
-# Set up project context for agents
-claude-code context add --type user-stories ./docs/user-stories/
-claude-code context add --type technical-specs ./docs/technical/
-claude-code context add --type api-schemas ./schemas/commercetools/
-```
-
-### 2. Agent Development
-
-```bash
-# Develop with specific agents
-claude-code develop --agent marketplace-agent --focus "user onboarding"
-claude-code develop --agent inventory-agent --focus "bulk listing features"
-```
-
-### 3. Subagent Coordination
-
-```bash
-# Deploy coordinated subagents
-claude-code subagents deploy --category image-processing
-claude-code subagents deploy --category pricing-suggestions
-```
+Each agent has a context give using docs. For example, frontend agent has @docs/technical-specs/frontend.md
 
 ## 🔧 CommerceTools Integration
 
