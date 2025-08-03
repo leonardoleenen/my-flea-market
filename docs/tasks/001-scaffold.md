@@ -24,15 +24,9 @@ This task involves setting up the initial Next.js application with TypeScript, T
 ### 1. Initialize Next.js Application
 
 ```bash
-yarn create next-app . --typescript --tailwind --app --src-dir --import-alias "@/*"
+npx create-next-app@14 temp-project --typescript --tailwind --eslint --app --src-dir --import-alias "@/*" --empty --use-yarn --yes
+mv temp-project/* . && rm -rf temp-project
 ```
-
-When prompted:
-
-- Would you like to use ESLint? → Yes
-- Would you like to use `src/` directory? → Yes
-- Would you like to use App Router? → Yes
-- Would you like to customize the default import alias? → No
 
 ### 2. Install Additional Dependencies
 
