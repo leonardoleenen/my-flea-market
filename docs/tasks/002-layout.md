@@ -49,7 +49,7 @@ This task establishes the foundational layout structure for the MyFleaMarket app
 
 ### Step 2: Create the Layout Structure
 
-1. **Create the root layout file at `src/app/layout.tsx`:**
+1. **Uodate the root layout file at `src/app/layout.tsx` with this content:**
 
    ```typescript
    import type { Metadata } from "next";
@@ -145,7 +145,7 @@ This task establishes the foundational layout structure for the MyFleaMarket app
 
 ### Step 3: Create a Simple Page
 
-1. **Create the home page at `src/app/page.tsx`:**
+1. **Update the home page at `src/app/page.tsx` with this content:**
 
    ```typescript
    import { Button } from "@/components/ui/button";
@@ -230,7 +230,7 @@ This task establishes the foundational layout structure for the MyFleaMarket app
 1. **Start the development server:**
 
    ```bash
-   npm run dev
+    yarn dev
    ```
 
 2. **Navigate to http://localhost:3000 and verify:**
@@ -241,56 +241,6 @@ This task establishes the foundational layout structure for the MyFleaMarket app
    - Tailwind utilities are working (check spacing, colors)
    - shadcn/ui components render correctly
 
-3. **Test theme switching by adding a theme toggle component:**
-
-   ```bash
-   npx shadcn-ui@latest add dropdown-menu
-   ```
-
-   Then create `src/components/theme-toggle.tsx`:
-
-   ```typescript
-   "use client";
-
-   import * as React from "react";
-   import { Moon, Sun } from "lucide-react";
-   import { useTheme } from "next-themes";
-
-   import { Button } from "@/components/ui/button";
-   import {
-     DropdownMenu,
-     DropdownMenuContent,
-     DropdownMenuItem,
-     DropdownMenuTrigger,
-   } from "@/components/ui/dropdown-menu";
-
-   export function ThemeToggle() {
-     const { setTheme } = useTheme();
-
-     return (
-       <DropdownMenu>
-         <DropdownMenuTrigger asChild>
-           <Button variant="outline" size="icon">
-             <Sun className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-             <Moon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-             <span className="sr-only">Toggle theme</span>
-           </Button>
-         </DropdownMenuTrigger>
-         <DropdownMenuContent align="end">
-           <DropdownMenuItem onClick={() => setTheme("light")}>
-             Light
-           </DropdownMenuItem>
-           <DropdownMenuItem onClick={() => setTheme("dark")}>
-             Dark
-           </DropdownMenuItem>
-           <DropdownMenuItem onClick={() => setTheme("system")}>
-             System
-           </DropdownMenuItem>
-         </DropdownMenuContent>
-       </DropdownMenu>
-     );
-   }
-   ```
 
 ## Verification Steps
 
@@ -373,7 +323,6 @@ This task establishes the foundational layout structure for the MyFleaMarket app
 - [ ] Basic page displays "Hello World" with proper styling
 - [ ] Tailwind CSS utilities work correctly
 - [ ] shadcn/ui components render with correct styling
-- [ ] Theme system allows switching between light/dark/system
 - [ ] No console errors or warnings
 - [ ] TypeScript compiles successfully
 - [ ] All files follow the atomic design structure
@@ -381,9 +330,4 @@ This task establishes the foundational layout structure for the MyFleaMarket app
 - [ ] Development server runs without issues
 - [ ] All verification steps pass
 
-## Notes
-
-- This setup provides the foundation for all future UI development
-- The theme system will be extended in future tasks
-- Keep the layout simple for now; complexity will be added incrementally
-- Focus on establishing patterns that scale well
+ 

@@ -222,20 +222,8 @@ src/components/
   - Type-safe translations
   - Locale routing
 
-## 12. Analytics & Monitoring
 
-### Analytics
-- **Google Analytics 4**: Via gtag
-- **Vercel Analytics**: Performance metrics
-
-### Error Tracking
-- **Sentry**: Error monitoring (future)
-
-### Performance Monitoring
-- **Web Vitals**: Core metrics
-- **Vercel Speed Insights**: Real user monitoring
-
-## 13. Build & Deployment
+## 12. Build & Deployment
 
 ### Build Tools
 - **Next.js CLI**: Build commands
@@ -247,21 +235,8 @@ src/components/
 - **.env.production**: Production values
 - **Runtime config**: Dynamic values
 
-### CI/CD
-- **GitHub Actions**: Automated workflows
-  - Linting
-  - Type checking
-  - Testing
-  - Building
 
-### Hosting
-- **Vercel**: Recommended platform
-  - Edge functions
-  - Image optimization
-  - Analytics
-  - Preview deployments
-
-## 14. Security Considerations
+## 13. Security Considerations
 
 ### Best Practices
 - **Content Security Policy**: Header configuration
@@ -274,28 +249,8 @@ src/components/
 - **npm audit**: Regular checks
 - **Dependabot**: Automated updates
 
-## 15. Folder Structure
 
-```
-src/
-├── app/                    # Next.js app directory
-│   ├── (auth)/            # Auth route group
-│   ├── (shop)/            # Shop route group
-│   ├── api/               # API routes
-│   ├── layout.tsx         # Root layout
-│   └── page.tsx           # Home page
-├── components/            # Atomic design components
-├── hooks/                 # Custom React hooks
-├── lib/                   # Utilities
-│   ├── commercetools/     # CT client
-│   ├── utils/             # Helper functions
-│   └── constants/         # App constants
-├── types/                 # TypeScript types
-├── styles/               # Global styles
-└── middleware.ts         # Next.js middleware
-```
-
-## 16. Code Standards
+## 14. Code Standards
 
 ### Naming Conventions
 - **Components**: PascalCase
@@ -310,6 +265,9 @@ src/
 3. Absolute imports (@/)
 4. Relative imports
 5. Type imports
+
+### Styling
+- **React Modules**: Use always react modules for components
 
 ### Component Structure
 ```typescript
@@ -338,23 +296,9 @@ export const Component: FC<ComponentProps> = ({ prop }) => {
 - **CLS**: < 0.1
 - **Bundle Size**: < 200KB (first load JS)
 
-## 18. Browser Support
 
-### Targets
-- Chrome/Edge: Last 2 versions
-- Firefox: Last 2 versions
-- Safari: Last 2 versions
-- Mobile: iOS 13+, Android 6+
 
-## 19. Development Workflow
-
-### Branch Strategy
-- **main**: Production
-- **develop**: Development
-- **feature/***: New features
-- **fix/***: Bug fixes
-
-### Commit Convention
+## 18.Commit Convention
 - **feat**: New feature
 - **fix**: Bug fix
 - **docs**: Documentation
@@ -363,11 +307,3 @@ export const Component: FC<ComponentProps> = ({ prop }) => {
 - **test**: Tests
 - **chore**: Maintenance
 
-## 20. Required VS Code Extensions
-
-- ESLint
-- Prettier
-- Tailwind CSS IntelliSense
-- TypeScript Vue Plugin
-- GitLens
-- Error Lens

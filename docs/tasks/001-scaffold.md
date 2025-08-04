@@ -2,7 +2,7 @@
 
 ## Overview
 
-This task involves setting up the initial Next.js application with TypeScript, Tailwind CSS, ESLint, and Prettier. This forms the foundation for the MyFleaMarket project. To implement this task frontend agent must be needed
+This task involves setting up the initial Next.js application with TypeScript, Tailwind CSS, ESLint, and Prettier. This forms the foundation for the MyFleaMarket project. To implement or run this task use frontend agent
 
 ## Objectives
 
@@ -47,7 +47,6 @@ Create `.eslintrc.json`:
   "extends": [
     "next/core-web-vitals",
     "plugin:@typescript-eslint/recommended",
-    "plugin:react-hooks/recommended",
     "plugin:jsx-a11y/recommended",
     "prettier"
   ],
@@ -57,7 +56,7 @@ Create `.eslintrc.json`:
     "sourceType": "module",
     "project": "./tsconfig.json"
   },
-  "plugins": ["@typescript-eslint", "react-hooks", "jsx-a11y"],
+  "plugins": ["@typescript-eslint", "jsx-a11y"],
   "rules": {
     "@typescript-eslint/no-unused-vars": "error",
     "@typescript-eslint/no-explicit-any": "warn",
@@ -81,7 +80,7 @@ Create `.prettierrc.json`:
   "trailingComma": "es5",
   "singleQuote": true,
   "printWidth": 100,
-  "tabWidth": 2,
+  "tabWidth": 4,
   "useTabs": false,
   "bracketSpacing": true,
   "arrowParens": "always",
@@ -276,6 +275,7 @@ Create `.cursor/settings.json`:
    ```bash
    yarn validate
    ```
+
    - All checks should pass
 
 ## Common Issues and Solutions

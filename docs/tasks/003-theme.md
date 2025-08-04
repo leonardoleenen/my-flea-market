@@ -23,7 +23,7 @@ Using frontend agent, Implement a custom theme system for the MyFleaMarket appli
 
 ### Color Palette
 
-- **Light Theme:**
+
 
   - Background: Cream (rgb(250, 247, 245))
   - Foreground: Dark (rgb(26, 26, 26))
@@ -32,13 +32,7 @@ Using frontend agent, Implement a custom theme system for the MyFleaMarket appli
   - Muted: Light brown (rgb(240, 235, 232))
   - Accent: Light yellow (rgb(254, 243, 199))
 
-- **Dark Theme:**
-  - Background: Dark brown (rgb(28, 25, 23))
-  - Foreground: Light (rgb(245, 245, 244))
-  - Primary: Bright red (rgb(185, 28, 28))
-  - Secondary: Deep amber (rgb(146, 64, 14))
-  - Muted: Medium brown (rgb(41, 37, 36))
-  - Accent: Amber (rgb(180, 83, 9))
+ 
 
 ### Typography
 
@@ -98,12 +92,6 @@ const ibmPlexMono = IBM_Plex_Mono({
     --background: rgb(250, 247, 245);
     --foreground: rgb(26, 26, 26);
     /* ... copy all variables from theme-recomendation.css ... */
-  }
-
-  .dark {
-    --background: rgb(28, 25, 23);
-    --foreground: rgb(245, 245, 244);
-    /* ... copy all dark theme variables ... */
   }
 }
 

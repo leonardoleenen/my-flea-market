@@ -7,7 +7,7 @@ This roadmap defines the development process for the MyFleaMarket project. The d
 ## General Rules
 
 1. **Sequential Development**: Each phase must be completed before starting the next
-2. **Completion Marking**: Phases and tasks marked with ✅ are completed
+2. **Completion Marking**: Phases marked with ✅ are completed. When a task is completed, [X] in the current file for current task
 3. **Task Tracking**: Each phase contains multiple tasks that should be tracked and completed
 4. **Code Quality**: All code must pass linting and type checking before phase completion
 5. **Testing**: Each phase should include appropriate tests
@@ -26,7 +26,7 @@ This roadmap defines the development process for the MyFleaMarket project. The d
 - [ ] see `/docs/tasks/001-scaffold.md` to how implement scaffold
 - [ ] see `/docs/tasks/002-layout.md` to how create default layout
 - [ ] see `/docs/tasks/003-theme.md` to implement theme and colors
-- [ ] see `/docs/tasks/004-commercetools-enablement.md` to implement commercetools libraries
+- [ ] see `/docs/tasks/005-commercetools-enablement.md` to implement commercetools libraries
 
 **Acceptance Criteria**:
 
@@ -45,16 +45,7 @@ This roadmap defines the development process for the MyFleaMarket project. The d
 
 **Tasks**:
 
-- [ ] Design landing page layout
-- [ ] Create hero section component
-- [ ] Implement featured products section
-- [ ] Create category showcase component
-- [ ] Implement testimonials/reviews section
-- [ ] Add call-to-action sections
-- [ ] Implement responsive design
-- [ ] Add SEO meta tags
-- [ ] Optimize performance (images, lazy loading)
-- [ ] Create landing page tests
+- [ ] see `/docs/tasks/004-landing-page.md` to implement landing page
 
 **Acceptance Criteria**:
 
@@ -73,24 +64,9 @@ This roadmap defines the development process for the MyFleaMarket project. The d
 
 **Tasks**:
 
-- [ ] Create product grid/list layout components
-- [ ] Implement product card component
-- [ ] Add filtering sidebar (category, price, condition)
-- [ ] Implement search functionality
-- [ ] Add sorting options (price, date, popularity)
-- [ ] Implement pagination or infinite scroll
-- [ ] Add loading states and skeleton screens
-- [ ] Create empty state components
-- [ ] Implement URL-based filtering
-- [ ] Add breadcrumb navigation
-- [ ] Create PLP tests
-
-**Acceptance Criteria**:
-
-- Filters update URL parameters
-- Search returns relevant results
-- Performance optimized for large product lists
-- Responsive on all devices
+- [ ] see `/docs/tasks/006-product-card-plp.md` to implement product card before plp page. This component must use atomic design criteria
+- [ ] see `/docs/tasks/007-plp.md` to implement pdp
+- [ ] commercetools-expert and frontend must work in this task
 
 ---
 
